@@ -136,7 +136,7 @@ Through this project, the following concepts were practiced:
 
 ## 👨‍💻 Author
 
-Priyansh Masiyava
+Pratham rana
 
 Computer Engineering Student
 
